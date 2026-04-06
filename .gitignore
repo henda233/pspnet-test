@@ -1,0 +1,8 @@
+.venv/
+segmentation_models.pytorch/
+cron/
+sessions/
+state/
+heartbeat.log
+HEARTBEAT.md
+skills/
