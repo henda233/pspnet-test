@@ -5,7 +5,7 @@ source_contents:
 dependencies: []
 created_at: 2025-04-06 21:25:00
 updated_at: 2025-04-06 21:25:00
-audit_status: pending
+audit_status: approved
 ---
 
 # 📖 摘要：PSPNet语义分割项目概述
