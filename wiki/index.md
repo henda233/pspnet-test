@@ -1,6 +1,6 @@
 # 🗂️ WIKI Index（全局摘要索引）
 
-> 🔄 最后同步：2025-04-06 21:25 | 🤖 维护Agent：v1.0 | 📦 总摘要数：3
+> 🔄 最后同步：2025-04-06 22:00 | 🤖 维护Agent：v1.0 | 📦 总摘要数：4
 
 ## 📊 模块总览
 
@@ -9,6 +9,7 @@
 | `abs_20250406210001` | `project/overview` | [🔗](./abstract/project/overview.md) | 项目目标与结构已冻结 | ✅ 无循环依赖 | 04-06 |
 | `abs_20250406210002` | `smp/docs` | [🔗](./abstract/smp/smp_readme.md) | SMP库完整文档摘要 | ✅ 无循环依赖 | 04-06 |
 | `abs_20250406210003` | `docs/pspnet` | [🔗](./abstract/docs/pspnet_api.md) | PSPNet API参数详解 | ✅ 依赖abs_20250406210002 | 04-06 |
+| `abs_20250406215801` | `project/env_setup` | [🔗](./abstract/project/env_setup.md) | 本地环境搭建完成，验证通过 | ✅ 依赖abs_20250406210001 | 04-06 |
 
 ## 🚨 待处理/阻塞项
 
@@ -16,4 +17,5 @@
 
 ## 📝 全局更新日志（近10条）
 
+- `04-06 22:00`: `Execute` 完成本地环境搭建与验证，产出 `verify_env.py`，已Ingest
 - `04-06 21:25`: `Init` 完成WIKI记忆库初始化，产出3个摘要文件，已更新index
